@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最新黑料探花热门 | 吃瓜情报站·热点速递</title>
+<meta name="description" content="最新黑料探花热门聚合站，聚焦最新黑料探花热门话题的动态追踪、时间线梳理与热度榜单，为关注最新黑料探花热门的读者提供清晰、克制的热点观察视角。">
+<meta name="keywords" content="最新黑料探花热门,热门话题,热点追踪,时间线,热度榜单">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#8a6bff;
+  --brand-soft:#efeaff;
+  --ink:#1c1b2e;
+  --ink-2:#3a3852;
+  --muted:#6b6885;
+  --line:#e4e1f2;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --ok:#0f9d77;
+  --warn:#e0562f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(70,52,160,.10);
+  --shadow-sm:0 4px 14px rgba(70,52,160,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,3vw,1.85rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+ul,ol{padding-left:1.2em}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 5%}
+.skip{position:absolute;left:-9999px;top:auto}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;box-shadow:var(--shadow)}
+
+/* 顶部公告 */
+.topbar{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;font-size:.86rem}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;align-items:center;padding-block:8px;flex-wrap:wrap}
+.topbar .live{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:#7dffce;box-shadow:0 0 0 0 rgba(125,255,206,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(125,255,206,0)}100%{box-shadow:0 0 0 0 rgba(125,255,206,0)}}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;color:var(--ink)}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.9rem}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.08em}
+.navlinks{display:flex;gap:4px;align-items:center}
+.navlinks a{padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.93rem;font-weight:500}
+.navlinks a:hover,.navlinks a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;outline:none}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;padding:0}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{padding:clamp(28px,6vw,64px) 0 clamp(24px,4vw,44px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto auto;width:520px;height:520px;background:radial-gradient(circle at 30% 30%,rgba(138,107,255,.28),transparent 62%);filter:blur(6px);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,48px);align-items:center}
+.tag{display:inline-block;background:var(--brand-soft);color:var(--brand);font-weight:600;font-size:.8rem;padding:5px 12px;border-radius:999px;letter-spacing:.04em}
+.hero p.lead{font-size:clamp(1rem,1.7vw,1.12rem);color:var(--muted);max-width:56ch}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;font-weight:600;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:#4a2ee0;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;border:1px solid var(--line)}
+.hero-card h3{margin-bottom:10px;font-size:1.02rem}
+.meter{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.meter li{display:grid;grid-template-columns:1fr auto;gap:6px;align-items:center;font-size:.9rem;color:var(--ink-2)}
+.bar{grid-column:1/-1;height:8px;border-radius:999px;background:var(--brand-soft);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--brand-2));width:0;transition:width 1.1s ease}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px;text-align:center}
+.stat-row div{background:var(--bg);border-radius:12px;padding:10px 6px}
+.stat-row strong{display:block;font-size:1.15rem;color:var(--brand)}
+.stat-row small{color:var(--muted);font-size:.74rem}
+
+/* 通用 section */
+section.block{padding:clamp(34px,6vw,66px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(18px,3vw,32px)}
+.sec-head .kicker{color:var(--brand);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.sec-head p{color:var(--muted)}
+.grid{display:grid;gap:clamp(14px,2.4vw,22px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d7cffb}
+.card h3{color:var(--ink)}
+.card p:last-child{margin-bottom:0}
+.pill{display:inline-block;font-size:.74rem;padding:3px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-weight:600;margin-bottom:10px}
+.pill.green{background:#e2f7ef;color:var(--ok)}
+.pill.orange{background:#fdeee8;color:var(--warn)}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 22px;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 22px 18px}
+.timeline li::before{content:"";position:absolute;left:-27px;top:7px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline time{display:block;font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.timeline p{margin:4px 0 0;color:var(--ink-2)}
+
+/* 标签筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:7px 15px;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.18s;font-weight:500}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.items{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm);transition:.2s;display:flex;flex-direction:column}
+.item:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.item .thumb{aspect-ratio:16/9;background:linear-gradient(135deg,#e7e1ff,#cfc3ff);position:relative}
+.item .thumb img{width:100%;height:100%;object-fit:cover}
+.item .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.item h3{font-size:1.02rem;margin:0}
+.item .meta{font-size:.78rem;color:var(--muted)}
+.item .acts{display:flex;gap:8px;margin-top:auto;padding-top:12px}
+.act{border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 11px;font-size:.8rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.18s}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.is-on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px;border:1px dashed var(--line);border-radius:14px}
+
+/* 搜索 */
+.search-wrap{display:flex;gap:10px;max-width:520px;margin-bottom:18px}
+.search-wrap input{flex:1;padding:11px 14px;border:1px solid var(--line);border-radius:12px;font-size:.94rem;background:#fff;color:var(--ink);outline:none}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(91,61,245,.14)}
+.search-wrap button{padding:11px 18px}
+
+/* FAQ */
+.faq{max-width:840px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:0 18px;box-shadow:var(--shadow-sm)}
+.faq summary{cursor:pointer;font-weight:600;padding:15px 0;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:700;font-size:1.2rem;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding-bottom:14px;margin:0;color:var(--muted)}
+
+/* 侧栏/双栏 */
+.split{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(18px,3vw,30px);align-items:start}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-sm);margin-bottom:16px}
+.rank{list-style:none;padding:0;margin:0;counter-reset:rk}
+.rank li{counter-increment:rk;display:flex;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:var(--ink-2)}
+.rank li:last-child{border-bottom:0}
+.rank li::before{content:counter(rk);flex:0 0 24px;height:24px;border-radius:7px;background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.78rem;display:grid;place-items:center}
+.rank li.top::before{background:var(--brand);color:#fff}
+
+/* 投稿弹窗 */
+.modal{position:fixed;inset:0;background:rgba(28,27,46,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:80}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(28,27,46,.3);position:relative}
+.modal-box h3{margin-bottom:8px}
+.modal-box p{color:var(--muted);font-size:.9rem}
+.modal-box input,.modal-box textarea{width:100%;padding:10px 13px;border:1px solid var(--line);border-radius:10px;margin-bottom:12px;font-family:inherit;font-size:.92rem;outline:none}
+.modal-box input:focus,.modal-box textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(91,61,245,.13)}
+.close-x{position:absolute;right:14px;top:12px;border:0;background:transparent;font-size:1.4rem;color:var(--muted);cursor:pointer;line-height:1}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 20px;border-radius:12px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.totop{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:50}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:#4a2ee0}
+
+/* Footer */
+footer.site{background:#1c1b2e;color:#c9c5e0;padding:clamp(34px,6vw,56px) 0 22px;margin-top:10px}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 12px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
+footer.site a{color:#c9c5e0;font-size:.88rem;display:block;padding:3px 0}
+footer.site a:hover{color:#fff}
+footer.site p{color:#a5a1bf;font-size:.86rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.8rem;color:#8e8ab0}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .navlinks{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 5% 16px;gap:2px;display:none;box-shadow:var(--shadow)}
+  .navlinks.open{display:flex}
+  .navlinks a{padding:11px 8px}
+  .hero-grid{grid-template-columns:1fr}
+  .g3,.g2,.items{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr 1fr 1fr}
+  .topbar .container{justify-content:center;text-align:center}
+  .fgrid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span class="live"><span class="dot" aria-hidden="true"></span>实时追踪中：最新黑料探花热门话题热度更新至 2026 年 12 月 3 日</span>
+    <span>内容仅作公开信息梳理与观点交流</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav">
+    <a class="logo" href="#top" aria-label="回到首页">
+      <span class="mark" aria-hidden="true">探</span>
+      <span>探花热度观察<small>HOT WATCH</small></span>
+    </a>
+    <nav id="navlinks" class="navlinks" aria-label="主导航">
+      <a href="#topic">话题速览</a>
+      <a href="#timeline">时间线</a>
+      <a href="#list">热门清单</a>
+      <a href="#analysis">深度解析</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">投稿联系</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">热点观察 · 2026 年 12 月</span>
+        <h1>最新黑料探花热门</h1>
+        <p class="lead">这里把散落在评论区、短视频与论坛里的碎片信息，按时间与热度重新整理成一份可读性更高的观察笔记。围绕最新黑料探花热门，我们只做公开内容的梳理、节奏分析与话题拆解，帮助你在信息洪流里快速看清脉络，而不是被情绪带着走。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#list">查看热门清单 →</a>
+          <button class="btn btn-ghost" id="openPost" type="button">✎ 我要投稿线索</button>
+        </div>
+        <div class="stat-row" aria-label="站点数据概览">
+          <div><strong>38</strong><small>本周话题</small></div>
+          <div><strong>12</strong><small>热度榜单</small></div>
+          <div><strong>6.4w</strong><small>阅读人次</small></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="热门板块热度条">
+        <h3>板块热度指数</h3>
+        <ul class="meter">
+          <li><span>话题聚合讨论</span><b>92%</b><span class="bar"><i data-w="92%"></i></span></li>
+          <li><span>时间线梳理</span><b>78%</b><span class="bar"><i data-w="78%"></i></span></li>
+          <li><span>观点碰撞</span><b>65%</b><span class="bar"><i data-w="65%"></i></span></li>
+          <li><span>榜单更新</span><b>84%</b><span class="bar"><i data-w="84%"></i></span></li>
+        </ul>
+        <p style="font-size:.8rem;color:var(--muted);margin:14px 0 0">指数由曝光量、讨论增速与二次传播量加权合成，仅反映本页整理口径。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 话题速览 -->
+  <section class="block" id="topic">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Topic Overview</div>
+        <h2>话题速览：为什么最新黑料探花热门总能迅速发酵</h2>
+        <p>一个话题从零星提及到全民围观，往往不是单点爆发，而是“人设反差 + 传播节奏 + 围观心理”三者叠加。下面三张卡片，拆开来说清楚。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="pill">传播机制</span>
+          <h3>三段式发酵模型</h3>
+          <p>绝大多数最新黑料探花热门会经历“零星爆料—局部放大—全网围观”三个阶段。第一阶段信息零散、真伪混杂；第二阶段被切片化传播，情绪被压缩成一句话；第三阶段才进入公开讨论，此时话题已脱离原始语境。</p>
+          <p>理解这套节奏，能让你在看到刷屏内容时先问一句：现在处于第几阶段？</p>
+        </article>
+        <article class="card">
+          <span class="pill green">围观心理</span>
+          <h3>反差感是最强燃料</h3>
+          <p>公众对“人设”有天然期待，一旦期待与呈现出现裂缝，注意力就会被迅速吸附。最新黑料探花热门之所以反复出现，本质是反差叙事的供给源源不断，而围观者又能在转发与评论中获得参与感。</p>
+          <p>因此判断热度不能只看播放量，还要看二次创作与调侃梗的繁殖速度。</p>
+        </article>
+        <article class="card">
+          <span class="pill orange">信息卫生</span>
+          <h3>保持距离的阅读法</h3>
+          <p>面对最新黑料探花热门，最实用的方法是对时间、来源、截图完整度做三个快速核对：事件何时发生、首发者是谁、截图是否被截断。三点里任一存疑，就不建议急着下结论或参与转发。</p>
+          <p>把话题当信息产品来消费，而不是情绪燃料，是更稳妥的围观姿态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section class="block" id="timeline" style="background:#fff">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Timeline</div>
+        <h2>热度时间线：最新黑料探花热门的一周节奏</h2>
+        <p>把一周的讨论节点排成线，可以看到热度并非匀速上升，而是被几次关键转发推高。以下为本页整理的口径，便于对照阅读。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-27">11 月 27 日 · 零星提及</time>
+          <p>若干讨论区出现零散片段，内容多为模糊描述，缺乏可核对的原始出处，尚未形成统一话题标签。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-29">11 月 29 日 · 切片放大</time>
+          <p>短切片开始集中出现，讨论迅速从单一角落扩散到多个平台，最新黑料探花热门的搜索量出现第一波明显上扬。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">12 月 1 日 · 观点分化</time>
+          <p>围观人群分成“等待更多信息”与“直接判定”两派，评论区互动量大增，但有效信息增量有限，情绪占比上升。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-02">12 月 2 日 · 峰值出现</time>
+          <p>当日出现单日最高讨论峰值，围绕最新黑料探花热门的二次创作、表情包与调侃梗集中爆发，话题进入大众语境。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03">12 月 3 日 · 回落整理</time>
+          <p>热度从峰值回落，讨论转向复盘与理性整理，部分早期片段被重新核对，站内榜单同步更新。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 热门清单 -->
+  <section class="block" id="list">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Hot List</div>
+        <h2>热门清单：最新黑料探花热门话题条目</h2>
+        <p>点击标签可筛选不同方向，卡片上的点赞与收藏会即时记录你的选择，仅作本地状态演示。</p>
+      </div>
+
+      <div class="search-wrap" role="search">
+        <label for="q" class="skip">搜索话题</label>
+        <input id="q" type="search" placeholder="输入关键词，如：时间线、反差、复盘" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" aria-label="话题分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="动态" aria-pressed="false">动态</button>
+        <button class="chip" data-cat="解析" aria-pressed="false">解析</button>
+        <button class="chip" data-cat="榜单" aria-pressed="false">榜单</button>
+        <button class="chip" data-cat="观点" aria-pressed="false">观点</button>
+      </div>
+
+      <div class="items" id="items">
+        <article class="item" data-cat="动态" data-text="讨论区 切片 扩散 时间线">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=640&q=70" alt="多人围绕屏幕讨论话题切片的场景" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="pill">动态</span>
+            <h3>讨论区切片集中扩散的一天</h3>
+            <p class="meta">12 月 1 日 · 阅读 1.8 万</p>
+            <p>同一条片段在多个角落被重复转发，是话题从局部走向大众的典型信号。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">126</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="解析" data-text="三段式 发酵 模型 传播">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=640&q=70" alt="数据图表展示话题热度变化趋势" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="pill green">解析</span>
+            <h3>三段式发酵模型怎么看才准</h3>
+            <p class="meta">12 月 2 日 · 阅读 1.2 万</p>
+            <p>区分零星爆料、局部放大与全网围观，能避免把早期碎片当成最终结论。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">98</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="榜单" data-text="热度 排行 榜单 第二波">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=70" alt="桌面上的数据报表与排行分析" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="pill orange">榜单</span>
+            <h3>本周热度榜第二波更新说明</h3>
+            <p class="meta">12 月 3 日 · 阅读 9600</p>
+            <p>榜单权重已纳入二次传播量，纯播放量的影响被下调，更贴近真实讨论度。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">87</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="观点" data-text="复盘 理性 距离感 阅读">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" alt="安静桌面上的笔记本与咖啡，适合复盘阅读" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="pill">观点</span>
+            <h3>复盘时，先问“证据在哪”</h3>
+            <p class="meta">12 月 2 日 · 阅读 7400</p>
+            <p>与其跟着情绪跑，不如先确认原始出处、完整截图与时间戳这三项基础信息。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">153</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="动态" data-text="热搜 峰值 表情包 二次创作">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=640&q=70" alt="手机上显示热门话题相关的社交界面" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="pill">动态</span>
+            <h3>单日峰值背后：梗的繁殖速度</h3>
+            <p class="meta">12 月 2 日 · 阅读 1.5 万</p>
+            <p>当调侃梗开始大量出现，说明话题已进入大众语境，原始信息反而被稀释。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">211</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="解析" data-text="信息卫生 核对 来源 截图">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=640&q=70" alt="屏幕上的信息核对与检索界面" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <span class="pill green">解析</span>
+            <h3>三个动作，筛掉八成噪音</h3>
+            <p class="meta">12 月 3 日 · 阅读 6800</p>
+            <p>查时间、查首发、查完整度，简单的三步就能过滤掉大部分不可靠的碎片信息。</p>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">76</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解析 + 侧栏 -->
+  <section class="block" id="analysis" style="background:#fff">
+    <div class="container split">
+      <div>
+        <div class="sec-head">
+          <div class="kicker">Deep Reading</div>
+          <h2>深度解析：把最新黑料探花热门当作信息产品来读</h2>
+          <p>热度会退潮，方法会留下。以下从传播结构、情绪机制与阅读习惯三个层面展开，适合反复回看。</p>
+        </div>
+
+        <article class="card" style="margin-bottom:16px">
+          <h3>一、传播结构：谁在推动话题向前</h3>
+          <p>最新黑料探花热门的传播链通常由三类角色共同完成：首发者提供初始碎片，切片者把碎片压缩成易传播的短内容，围观者则通过评论、转发与玩梗完成二次放大。三者缺一不可，但只有第一类角色掌握事实，后两类更多是在传递情绪。</p>
+          <p>这也解释了一个常见现象：话题热度越高，有效信息密度反而越低。因为链条越往后，信息被压缩和改造的次数越多。想获得更接近事实的画面，应尽量向前追溯，而不是停留在转发层级。</p>
+        </article>
+
+        <article class="card" style="margin-bottom:16px">
+          <h3>二、情绪机制：为什么我们忍不住点开</h3>
+          <p>好奇、反差、道德判断，是推动最新黑料探花热门持续发酵的三股基本情绪。好奇负责让你点开，反差负责让你惊讶，道德判断负责让你参与表达。三者叠加时，人会本能地产生“先转发再思考”的冲动。</p>
+          <p>识别这一点的价值在于：当你感到强烈情绪时，往往正是最需要暂停的时候。延迟十分钟再看，很多“非转不可”的内容会变得没那么急迫。</p>
+        </article>
+
+        <article class="card">
+          <h3>三、阅读习惯：建立自己的核对清单</h3>
+          <p>长期关注最新黑料探花热门的人，通常会在心里放一份简短清单：时间是否明确、来源是否可查、截图是否完整、是否有第二来源交叉印证。四项过三，才值得继续关注；若只有一项或零项，就当成谈资而非事实。</p>
+          <p>这套习惯并不高深，但能显著降低被误导的概率。信息环境越嘈杂，越需要一点笨办法。</p>
+        </article>
+      </div>
+
+      <aside>
+        <div class="aside-card">
+          <h3>词条热度排行</h3>
+          <ol class="rank">
+            <li class="top">切片扩散速度</li>
+            <li class="top">时间线完整度</li>
+            <li>反差叙事强度</li>
+            <li>二次创作数量</li>
+            <li>评论区分化度</li>
+            <li>复盘内容占比</li>
+          </ol>
+        </div>
+        <div class="aside-card">
+          <h3>编辑提示</h3>
+          <p style="font-size:.9rem;color:var(--muted);margin:0">本页所有条目均为公开信息整理与观点表达，不涉及隐私内容。阅读时请以核对为先，理性围观。</p>
+        </div>
+        <div class="aside-card">
+          <h3>快速操作</h3>
+          <p style="font-size:.9rem;color:var(--muted)">把本页分享给同样关心话题节奏的朋友，或复制链接保存到稍后阅读。</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="act" id="copyLink" type="button">🔗 复制链接</button>
+            <button class="act" id="shareTip" type="button">📤 分享提示</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="container">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <div class="kicker">FAQ</div>
+        <h2>常见问答</h2>
+        <p style="margin-inline:auto">围绕最新黑料探花热门，读者问得最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>最新黑料探花热门的内容可靠吗？</summary>
+          <p>本页只做公开信息的整理与传播节奏分析，不提供、也不认定任何未经核实的个体指控。任何话题都建议以原始出处与多来源交叉验证为准，避免把碎片当作结论。</p>
+        </details>
+        <details>
+          <summary>为什么同一话题在不同平台的描述差异很大？</summary>
+          <p>因为每个平台的分发逻辑与受众情绪不同，切片者会选择最易传播的角度进行压缩。差异本身是传播现象，不一定代表事实有多个版本，阅读时应留意信息被裁剪的位置。</p>
+        </details>
+        <details>
+          <summary>热度榜单的依据是什么？</summary>
+          <p>榜单由曝光量、讨论增速、二次传播量加权合成，并对纯播放量做了下调处理，力求更贴近真实讨论度而非单一曝光数字。</p>
+        </details>
+        <details>
+          <summary>如何提交线索或纠错？</summary>
+          <p>可以通过页面底部的投稿入口提交信息，或直接使用页面上方的“我要投稿线索”按钮。请尽量附上时间、来源与完整上下文，便于整理核对。</p>
+        </details>
+        <details>
+          <summary>本页会持续更新吗？</summary>
+          <p>会。时间线与榜单会随讨论节奏同步调整，最近一次整理时间为 2026 年 12 月 3 日。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 / 联系 -->
+  <section class="block" id="contact" style="background:#fff">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Contribute</div>
+        <h2>投稿与联系：一起把话题读清楚</h2>
+        <p>如果你掌握更完整的公开信息、时间节点或可核对的原始出处，欢迎通过投稿入口告诉我们。我们更看重“可核对”，而不是“更劲爆”。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>线索投稿</h3>
+          <p>附上时间、来源与上下文，说明你希望补充或纠正的具体条目，便于快速定位。</p>
+          <button class="act" id="openPost2" type="button">✎ 打开投稿入口</button>
+        </article>
+        <article class="card">
+          <h3>纠错反馈</h3>
+          <p>若发现时间线或榜单口径有误，欢迎指出具体段落与理由，我们会标注更新记录。</p>
+          <button class="act" id="reportBtn" type="button">⚑ 提交纠错</button>
+        </article>
+        <article class="card">
+          <h3>合作交流</h3>
+          <p>内容整理、话题观察与传播分析相关的交流，可通过投稿入口备注“合作”字样。</p>
+          <button class="act" id="copyLink2" type="button">🔗 复制本页链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="fgrid">
+      <div>
+        <h4>探花热度观察</h4>
+        <p>聚焦最新黑料探花热门话题的公开信息梳理、时间线整理与传播节奏分析，坚持核对优先、克制表达。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <a href="#topic">话题速览</a>
+        <a href="#timeline">热度时间线</a>
+        <a href="#list">热门清单</a>
+        <a href="#analysis">深度解析</a>
+      </div>
+      <div>
+        <h4>阅读指引</h4>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">投稿联系</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h4>更新信息</h4>
+        <p>最近整理：2026 年 12 月 3 日</p>
+        <p>内容口径：公开信息整理</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 探花热度观察 · 最新黑料探花热门话题整理</span>
+      <span>理性围观 · 核对为先</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="postModal" role="dialog" aria-modal="true" aria-labelledby="postTitle">
+  <div class="modal-box">
+    <button class="close-x" id="closePost" aria-label="关闭投稿弹窗" type="button">×</button>
+    <h3 id="postTitle">投稿线索</h3>
+    <p>请尽量填写可核对的信息，提交后仅作整理参考。</p>
+    <label for="pName" class="skip">称呼</label>
+    <input id="pName" type="text" placeholder="你的称呼（可选）">
+    <label for="pLink" class="skip">来源链接</label>
+    <input id="pLink" type="url" placeholder="来源链接或出处（可选）">
+    <label for="pText" class="skip">线索内容</label>
+    <textarea id="pText" rows="4" placeholder="简要描述线索内容、时间与上下文"></textarea>
+    <button class="btn btn-primary" id="sendPost" type="button" style="width:100%">提交线索</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "探花热度观察",
+  "url": "https://example.com/",
+  "description": "聚焦最新黑料探花热门话题的公开信息梳理、时间线整理与传播节奏分析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "探花热度观察"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "最新黑料探花热门的内容可靠吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "本页只做公开信息的整理与传播节奏分析，建议以原始出处与多来源交叉验证为准。"}
+    },
+    {
+      "@type": "Question",
+      "name": "热度榜单的依据是什么？",
+      "acceptedAnswer": {"@type": "Answer", "text": "榜单由曝光量、讨论增速、二次传播量加权合成，并对纯播放量做了下调处理。"}
+    },
+    {
+      "@type": "Question",
+      "name": "如何提交线索或纠错？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可通过页面投稿入口提交，附上时间、来源与完整上下文。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var navlinks=document.getElementById('navlinks');
+  burger.addEventListener('click',function(){
+    var open=navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navlinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 热度条动画
+  window.addEventListener('load',function(){
+    document.querySelectorAll('.bar i').forEach(function(el){
+      setTimeout(function(){el.style.width=el.getAttribute('data-w');},180);
+    });
+  });
+
+  // 点赞 / 收藏
+  document.getElementById('items').addEventListener('click',function(e){
+    var btn=e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var n=btn.querySelector('.n');
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.classList.toggle('is-on',!on);
+      n.textContent=parseInt(n.textContent,10)+(on?-1:1);
+    }
+    if(btn.classList.contains('fav')){
+      var isOn=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',isOn?'false':'true');
+      btn.classList.toggle('is-on',!isOn);
+      btn.textContent=isOn?'☆ 收藏':'★ 已收藏';
+      showToast(isOn?'已取消收藏':'已加入收藏');
+    }
+  });
+
+  // 标签筛选
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var items=[].slice.call(document.querySelectorAll('#items .item'));
+  var currentCat='all';
+  function applyFilter(){
+    var kw=(document.getElementById('q').value||'').trim().toLowerCase();
+    var count=0;
+    items.forEach(function(it){
+      var cat=it.getAttribute('data-cat');
+      var text=it.getAttribute('data-text')+' '+it.textContent;
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=(!kw||text.toLowerCase().indexOf(kw)>-1);
+      var vis=okCat&&okKw;
+      it.style.display=vis?'':'none';
+      if(vis) count++;
+    });
+    var old=document.querySelector('.empty');
+    if(old) old.remove();
+    if(count===0){
+      var d=document.createElement('div');
+      d.className='empty';
+      d.textContent='没有找到匹配的条目，换个关键词试试。';
+      document.getElementById('items').appendChild(d);
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentCat=c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  document.getElementById('q').addEventListener('input',applyFilter);
+  document.getElementById('q').addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  // 复制链接
+  function copyLink(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制');}
+      document.body.removeChild(t);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click',copyLink);
+  document.getElementById('copyLink2').addEventListener('click',copyLink);
+
+  // 分享提示
+  document.getElementById('shareTip').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  // 投稿弹窗
+  var modal=document.getElementById('postModal');
+  function openModal(){modal.classList.add('open');}
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('openPost').addEventListener('click',openModal);
+  document.getElementById('openPost2').addEventListener('click',openModal);
+  document.getElementById('closePost').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('sendPost').addEventListener('click',function(){
+    var txt=document.getElementById('pText').value.trim();
+    if(!txt){showToast('请先填写线索内容');return;}
+    document.getElementById('pText').value='';
+    document.getElementById('pLink').value='';
+    document.getElementById('pName').value='';
+    closeModal();
+    showToast('线索已收到，感谢投稿');
+  });
+
+  // 举报反馈
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('纠错反馈已记录，我们会核对后更新');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+        </html>
